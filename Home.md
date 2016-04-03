@@ -1,4 +1,4 @@
-Welcome to the kaivamscs2016 wiki!
+
 <!DOCTYPE html>
 <html>
 <head>
